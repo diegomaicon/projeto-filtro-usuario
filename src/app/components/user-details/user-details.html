@@ -1,0 +1,43 @@
+<div class="user-details">
+  <mat-list>
+    <mat-list-item class="u-text-align-center">
+      <h3>Detalhes do Usuário</h3>
+    </mat-list-item>
+    <mat-divider></mat-divider>
+    <mat-list-item>
+      <h4>Nome:</h4>
+      <span class="mat-h3">{{ user.nome | pDashIfEmpty }}</span>
+    </mat-list-item>
+    <mat-divider></mat-divider>
+    <mat-list-item>
+      <h4>Email:</h4>
+      <span class="mat-h3">{{ user.email | pDashIfEmpty }}</span>
+    </mat-list-item>
+    <mat-divider></mat-divider>
+    <mat-list-item>
+      <h4>Telefone:</h4>
+      <span class="mat-h3">{{ user.telefone | pPhone | pDashIfEmpty }}</span>
+    </mat-list-item>
+    <mat-divider></mat-divider>
+    <mat-list-item>
+      <h4>Endereço:</h4>
+      <span class="mat-h3">{{ user.endereco | pAdress | pDashIfEmpty }}</span>
+    </mat-list-item>
+    <mat-divider></mat-divider>
+    <mat-list-item>
+      <h4>Situação:</h4>
+      <span class="mat-h3">{{ user.ativo | pStatus | pDashIfEmpty }}</span>
+    </mat-list-item>
+    <mat-divider></mat-divider>
+    <mat-list-item>
+      <h4>Função:</h4>
+      <span class="mat-h3">{{ user.funcao | pDashIfEmpty }}</span>
+    </mat-list-item>
+    <mat-divider></mat-divider>
+    <mat-list-item>
+      <h4>Data Cadastro:</h4>
+      <span class="mat-h3">{{ user.dataCadastro | date : 'dd/MM/yyyy' | pDashIfEmpty }}</span>
+    </mat-list-item>
+    <mat-divider></mat-divider>
+  </mat-list>
+</div>
